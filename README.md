@@ -1,0 +1,13 @@
+# Pokémon Tracker
+
+Every English and Japanese Scyther and Raikou card, with prices, price history, shop links, and a private list of what you own and what you paid.
+
+- `site/` is the whole website: plain HTML, CSS and JavaScript, with no build step.
+- `site/scyther/` and `site/raikou/` hold each Pokémon's cards, pictures and prices. Settings for both are in `site/mons.js`.
+- `update.py` refreshes prices from [TCGCSV](https://tcgcsv.com). GitHub runs it every day (`.github/workflows/prices.yml`), and the page reads the new prices straight from this repository.
+- Netlify hosts the site (`netlify.toml`). Sign-in is Netlify Identity, and `netlify/functions/list.mjs` keeps each person's list private in Netlify Blobs. Where Identity isn't on, lists are saved in the browser.
+- `site/lib/identity.js` is Netlify's sign-in library, bundled with `npm run identity`.
+
+To run it on your computer: `python -m http.server 8080 --directory site`, then open http://localhost:8080.
+
+A free fan site. Not affiliated with Nintendo, The Pokémon Company or TCGplayer.
