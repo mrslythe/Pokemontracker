@@ -1,7 +1,6 @@
 [build]
   publish = "site"
-  # The daily price update only changes prices.json, which the page reads from GitHub. Skip those builds to save credits.
-  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- site netlify netlify.toml package.json package-lock.json ':(exclude)site/*/prices.json'"
+  # The daily price commits say [skip netlify], so they never use build credits. The page reads prices from GitHub.
 
 [functions]
   node_bundler = "esbuild"
