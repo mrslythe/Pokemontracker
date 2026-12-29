@@ -1,19 +1,19 @@
 <!DOCTYPE html>
-<html lang="en" data-mon="scyther"><head><meta charset="utf-8"><title>Pokémon Tracker</title>
+<html lang="en" data-mon="scyther"><head><meta charset="utf-8"><title>Pocket Binder</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Track every English and Japanese Scyther and Raikou card: prices, price history, where to buy, what you own and what you paid.">
+<meta name="description" content="Track English and Japanese Scyther, Raikou, Ampharos and Miltank cards: prices, price history, where to buy, what you own and what you paid.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'self';style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;font-src https://fonts.gstatic.com;img-src 'self' data:;connect-src 'self' https://raw.githubusercontent.com;base-uri 'none';form-action 'self'">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css"></head><body>
-<nav class="mons" aria-label="Pokémon"><div class="w" id="mons"><div class="acct"><span id="who"></span><button id="signin" hidden>Sign in</button><button id="signout" hidden>Sign out</button></div></div></nav>
+<nav class="mons" aria-label="Pokémon"><div class="w" id="mons"><b class="brand">Pocket Binder</b><div class="acct"><span id="who"></span><button id="signin" hidden>Sign in</button><button id="signout" hidden>Sign out</button></div></div></nav>
 <header><div class="w"><div><h1 id="h1"></h1><p id="intro"></p><div class="stats" id="stats">Loading prices…</div></div><div class="fan" id="fan"></div></div></header>
 <nav class="sub" aria-label="Sections"><div class="w" id="subs"></div></nav>
 <main class="w">
 <div class="msg" id="msg" hidden role="status"></div>
 <section id="v-cards"><h2>All the cards</h2><p class="note" id="fresh"></p>
 <div class="bar"><label>Search<input type="search" id="find" placeholder="Set, number, rarity or year"></label>
-<label>Type<select id="kind"><option value="">All types</option><option value="card"></option><option value="cameo"></option><option value="vintage"></option></select></label>
+<label id="kindl">Type<select id="kind"><option value="">All types</option><option value="card"></option><option value="cameo"></option><option value="vintage"></option></select></label>
 <label>Language<select id="lang"><option value="">Both</option><option value="EN">English</option><option value="JP">Japanese</option></select></label>
 <label>Show<select id="show"><option value="">Everything</option><option value="need">Still need</option><option value="own">Owned</option><option value="deal">Listed under market</option></select></label>
 <label>Sort by<select id="sort"><option value="old">Oldest first</option><option value="new">Newest first</option><option value="low">Cheapest first</option><option value="high">Most valuable first</option><option value="up">Rising most</option><option value="down">Falling most</option></select></label></div>

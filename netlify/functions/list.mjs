@@ -2,7 +2,7 @@
 import { getUser, verifyRequestOrigin } from "@netlify/identity";
 import { getStore } from "@netlify/blobs";
 
-const MONS = ["scyther", "raikou"], MAX = 500;
+const MONS = ["scyther", "raikou", "ampharos", "miltank"], MAX = 500;
 const reply = (status, body) => Response.json(body, { status, headers: { "Cache-Control": "private, no-store" } });
 const goodKey = k => typeof k === "string" && k.length <= 80 && /^[0-9a-z]+\|/i.test(k);
 const goodCard = c => c && goodKey(c.key) && !isNaN(Date.parse(c.at)) &&

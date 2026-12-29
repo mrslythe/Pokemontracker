@@ -104,10 +104,10 @@ const getJSON=f=>fetch(f,{cache:"no-cache"}).then(r=>{if(!r.ok)throw r.status;re
 // The daily job saves prices to GitHub. Read them there, and fall back to the copy published with the site.
 const RAW=window.PRICES_FROM||"https://raw.githubusercontent.com/mrslythe/Pokemontracker/main/site/";
 const newestPrices=k=>fetch(RAW+k+"/prices.json",{signal:AbortSignal.timeout(8000)}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(p=>{if(!p.days)throw 0;return p}).catch(()=>getJSON(k+"/prices.json"));
-async function show(k,v){K=k;try{localStorage.mon=k}catch{}const m=MONS[k];document.documentElement.dataset.mon=k;document.title=m.name+" Finder";
+async function show(k,v){K=k;try{localStorage.mon=k}catch{}const m=MONS[k];document.documentElement.dataset.mon=k;document.title=m.name+" | Pocket Binder";
 for(const a of document.querySelectorAll(".mons a"))a.hash=="#"+k?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current");
-$("h1").textContent=m.name+" Finder";$("intro").textContent=m.intro;$("fan").innerHTML=m.fan.map(([i,t])=>`<img src="${k}/img/${i}.jpg" alt="${E(t)}">`).join("");$("foot").innerHTML=m.foot;
-$("kind").options[1].textContent=m.name+" cards";$("kind").options[2].textContent="Features "+m.name;$("kind").options[3].textContent=m.vintage;
+$("h1").textContent=m.name+" cards";$("intro").textContent=m.intro;$("fan").innerHTML=m.fan.map(([i,t])=>`<img src="${k}/img/${i}.jpg" alt="${E(t)}">`).join("");$("foot").innerHTML=m.foot;
+$("kind").options[1].textContent=m.name+" cards";$("kind").options[2].textContent="Features "+m.name;$("kind").options[3].textContent=m.vintage||"";$("kindl").hidden=!m.vintage;
 let f=[];try{f=JSON.parse(localStorage["filters:"+k]||"[]")}catch{}["find","lang","show","sort","kind"].forEach((i,n)=>$(i).value=f[n]??(i=="sort"?"old":""));
 $("mtitle").textContent=m.name+" merch";$("mnote").textContent=m.merchNote||"";cat="All";merch();if($("dlg").open)$("dlg").close();
 L=[];P={days:{}};days=[];I={};own=new Map;db=null;$("grid").innerHTML=$("count").textContent=$("fresh").textContent="";$("stats").textContent="Loading prices…";section(v);
@@ -140,7 +140,7 @@ try{let t="";if(mode=="in")await auth.login(m,p);else if(mode=="up")await auth.s
 const u=await auth.getUser();$("apass").value="";$("auth").close();say(u?t:"Almost there. Open the link in the email we sent you to finish creating your account.",u&&!t?[]:close);setUser(u)}catch(x){$("aerr").textContent=why(x)}$("ago").disabled=false};
 
 // ---- start
-$("mons").insertAdjacentHTML("afterbegin",Object.entries(MONS).map(([k,m])=>`<a href="#${k}">${m.name}</a>`).join(""));
+$("mons").querySelector(".brand").insertAdjacentHTML("afterend",Object.entries(MONS).map(([k,m])=>`<a href="#${k}">${m.name}</a>`).join(""));
 async function startAuth(){if(!auth)return;try{await auth.getSettings();canSign=true}catch{return}
 try{const c=await auth.handleAuthCallback();if(c?.type=="recovery")authMode("new");else if(c?.type=="invite"){invite=c.token;authMode("invite")}else if(c?.type=="confirmation")say("Your email is confirmed and you're signed in.",close)}catch{say("That link has expired or was already used. Try signing in, or ask for a new one.",close)}
 try{user=await auth.getUser()}catch{}

@@ -36,5 +36,27 @@ scyther:{name:"Scyther",intro:"Every English and Japanese Scyther card, plus the
 ["Figures","Bandai finger puppet, 2006","$9.00","eBay","https://www.ebay.com/itm/115806219705","Vintage 2 in figure."]]},
 raikou:{name:"Raikou",intro:"Every English and Japanese Raikou card, plus the cards Raikou appears on, with prices and where to buy.",
  fan:[["88537","Raikou Star card from Unseen Forces"],["478069","Raikou V card from Crown Zenith"],["88529","Holo Raikou card from Neo Revelation"]],
- vintage:"Non-TCG",foot:"The card list comes from TCGplayer and was checked against <a href=\"https://bulbapedia.bulbagarden.net/wiki/Raikou_(TCG)\" target=\"_blank\" rel=\"noopener\">Bulbapedia</a>. Cards that feature Raikou come from the <a href=\"https://www.elitefourum.com/t/list-of-all-pokemon-tcg-cameos-english/31105\" target=\"_blank\" rel=\"noopener\">Elite Fourum cameo list</a> and a look through related card art, so one could be missing."}
+ vintage:"Non-TCG",foot:"The card list comes from TCGplayer and was checked against <a href=\"https://bulbapedia.bulbagarden.net/wiki/Raikou_(TCG)\" target=\"_blank\" rel=\"noopener\">Bulbapedia</a>. Cards that feature Raikou come from the <a href=\"https://www.elitefourum.com/t/list-of-all-pokemon-tcg-cameos-english/31105\" target=\"_blank\" rel=\"noopener\">Elite Fourum cameo list</a> and a look through related card art, so one could be missing."},
+ampharos:{name:"Ampharos",intro:"English and Japanese Ampharos cards, with prices and where to buy.",
+ fan:[["83537","Holo Ampharos card from Aquapolis"],["83545","Ampharos Prime card from HeartGold SoulSilver"],["83535","Holo Ampharos card from Neo Revelation"]],
+ foot:"The card list comes from TCGplayer's catalog. Cards with Ampharos only in the background, and cards from outside the trading card game, aren't included.",
+ merchNote:"Prices and stock were read on December 29, 2026 and aren't updated daily. Each link opens the shop so you can check the current price.",
+ merch:[
+["Plush","Ampharos Sitting Cuties plush, 6½ in","$34.99","ToyWiz","https://toywiz.com/pokemon-sitting-cuties-ampharos-65-inch-plush/","Official Pokémon Center plush, sold by a reseller.","In stock"],
+["Plush","Ampharos plush resale","Prices vary","eBay",eb("ampharos plush pokemon center"),"Resale listings, cheapest first. Look for a Pokémon Center tag in the photos.",""],
+["Figures","Takara Tomy Ampharos, 2 in","$10.99","PokeVault","https://pokevault.com/ampharos-takara-tomy-moncolle-box-12-figure","Official 2023 Moncolle figure, imported from Japan.","In stock"],
+["Stickers and pins","Ampharos Nagasaki metal button","$11.99","PokeVault","https://pokevault.com/pokemon-local-acts-nagasaki-ampharos-metal-button-champon-noodles","Official 2025 Japan release, showing Ampharos with champon noodles.","In stock"],
+["For your cards","Ampharos ex Battle Deck","$16.62","TCGplayer","https://www.tcgplayer.com/product/484380","Official sealed deck with the Ampharos ex promo, number 016.",""],
+["Clothes","Ampharos shirts and stickers","Prices vary","Redbubble","https://www.redbubble.com/shop/ampharos+pokemon","Fan designs. The link opens all Ampharos designs.",""]]},
+miltank:{name:"Miltank",intro:"English and Japanese Miltank cards, with prices and where to buy.",
+ fan:[["571737","Miltank art rare card from VSTAR Universe"],["622601","Whitney's Miltank card from Pokémon VS"],["87461","Miltank card from Neo Genesis"]],
+ foot:"The card list comes from TCGplayer's catalog. Cards with Miltank only in the background, and cards from outside the trading card game, aren't included.",
+ merchNote:"Prices and stock were read on December 29, 2026 and aren't updated daily. Each link opens the shop so you can check the current price.",
+ merch:[
+["Home","Moomoo Milk mug","$14.99","Pokémon Center","https://www.pokemoncenter.com/category/kitchen","Official, from the 2026 Miltank kitchen collection. Launch price. The link opens the kitchen section.",""],
+["Home","Moomoo Milk apron","$29.99","Pokémon Center","https://www.pokemoncenter.com/category/kitchen","Official, from the 2026 Miltank kitchen collection. Launch price. The link opens the kitchen section.",""],
+["Home","Moomoo Milk metal sign","$29.99","Pokémon Center","https://www.pokemoncenter.com/category/kitchen","Official, from the 2026 Miltank kitchen collection. Launch price. The link opens the kitchen section.",""],
+["Home","Moomoo Milk bottles and caddy, set of 4","$59.99","Pokémon Center","https://www.pokemoncenter.com/category/kitchen","Official, from the 2026 Miltank kitchen collection. Launch price. The link opens the kitchen section.",""],
+["Plush","Miltank plush resale","Prices vary","eBay",eb("miltank plush pokemon center"),"Resale listings, cheapest first. Look for the Sitting Cuties version with a Pokémon Center tag.",""],
+["Clothes","Miltank shirts and stickers","Prices vary","Redbubble","https://www.redbubble.com/shop/miltank+pokemon","Fan designs. The link opens all Miltank designs.",""]]}
 };
