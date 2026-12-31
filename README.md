@@ -1,6 +1,6 @@
 # Pocket Binder
 
-English and Japanese Scyther, Raikou, Ampharos, Miltank and Lunatone cards, and cards illustrated by Sekio, Yuu Nishida, Hikaru Koike, Hitoshi Ariga and Dsuke, with prices, price history, shop links, and a private list of what you own and what you paid.
+English and Japanese Scyther, Raikou, Ampharos, Miltank and Lunatone cards, and cards illustrated by Sekio, Yuu Nishida, Hikaru Koike and Dsuke, with prices, price history, shop links, and a private list of what you own and what you paid.
 
 - `site/` is the whole website: plain HTML, CSS and JavaScript, with no build step.
 - The folders in `site/`, such as `site/scyther/` and `site/sekio/`, hold each collection's cards, pictures and prices. Settings for all of them are in `site/mons.js`.
