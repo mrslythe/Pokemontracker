@@ -61,5 +61,5 @@ miltank:{name:"Miltank",intro:"English and Japanese Miltank cards, with prices a
 ["Clothes","Miltank shirts and stickers","Prices vary","Redbubble","https://www.redbubble.com/shop/miltank+pokemon","Fan designs. The link opens all Miltank designs.",""]]},
 sekio:{name:"Sekio",title:"Cards by Sekio",find:"Pokémon, set, number or year",intro:"Pokémon cards illustrated by the artist Sekio, with prices and where to buy.",
  fan:[["175381","Magikarp card from Dragon Majesty"],["516159","Vileplume card from 151"],["178976","Eevee card from Lost Thunder"]],
- foot:"The card list comes from <a href=\"https://www.serebii.net/card/dex/artist/sekio.shtml\" target=\"_blank\" rel=\"noopener\">Serebii's Sekio page</a>, which lists 73 cards. Most are the English printings, so most Japanese versions aren't included."}
+ foot:"The card list comes from <a href=\"https://www.serebii.net/card/dex/artist/sekio.shtml\" target=\"_blank\" rel=\"noopener\">Serebii's Sekio page</a>, which lists 73 cards, plus Oranguru from Crown Zenith and Caterpie from McDonald's Collection 2019. Most are the English printings, so most Japanese versions aren't included."}
 };

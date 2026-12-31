@@ -72,5 +72,7 @@
 {"id": 138598, "cat": 3, "groupId": 1957, "lang": "EN", "set": "SM - Burning Shadows", "name": "Persian", "variants": [{"key": "138598|Normal", "print": "Normal"}, {"key": "138598|Reverse Holofoil", "print": "Reverse Holofoil"}]},
 {"id": 138603, "cat": 3, "groupId": 1957, "lang": "EN", "set": "SM - Burning Shadows", "name": "Noctowl", "variants": [{"key": "138603|Normal", "print": "Normal"}, {"key": "138603|Reverse Holofoil", "print": "Reverse Holofoil"}]},
 {"id": 138606, "cat": 3, "groupId": 1957, "lang": "EN", "set": "SM - Burning Shadows", "name": "Stufful", "variants": [{"key": "138606|Normal", "print": "Normal"}, {"key": "138606|Reverse Holofoil", "print": "Reverse Holofoil"}]},
-{"id": 130990, "cat": 3, "groupId": 1919, "lang": "EN", "set": "SM - Guardians Rising", "name": "Murkrow", "variants": [{"key": "130990|Normal", "print": "Normal"}, {"key": "130990|Reverse Holofoil", "print": "Reverse Holofoil"}]}
+{"id": 130990, "cat": 3, "groupId": 1919, "lang": "EN", "set": "SM - Guardians Rising", "name": "Murkrow", "variants": [{"key": "130990|Normal", "print": "Normal"}, {"key": "130990|Reverse Holofoil", "print": "Reverse Holofoil"}]},
+{"id": 478155, "cat": 3, "groupId": 17688, "lang": "EN", "set": "SWSH: Crown Zenith", "name": "Oranguru", "variants": [{"key": "478155|Normal", "print": "Normal"}, {"key": "478155|Reverse Holofoil", "print": "Reverse Holofoil"}]},
+{"id": 200960, "cat": 3, "groupId": 2555, "lang": "EN", "set": "McDonald's Promos 2019", "name": "Caterpie - 1/12", "variants": [{"key": "200960|Holofoil", "print": "Holofoil"}]}
 ]
