@@ -106,7 +106,7 @@ const RAW=window.PRICES_FROM||"https://raw.githubusercontent.com/mrslythe/Pokemo
 const newestPrices=k=>fetch(RAW+k+"/prices.json",{signal:AbortSignal.timeout(8000)}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(p=>{if(!p.days)throw 0;return p}).catch(()=>getJSON(k+"/prices.json"));
 async function show(k,v){K=k;try{localStorage.mon=k}catch{}const m=MONS[k];document.documentElement.dataset.mon=k;document.title=m.name+" | Pocket Binder";
 for(const a of document.querySelectorAll(".mons a"))a.hash=="#"+k?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current");
-$("h1").textContent=m.name+" cards";$("intro").textContent=m.intro;$("fan").innerHTML=m.fan.map(([i,t])=>`<img src="${k}/img/${i}.jpg" alt="${E(t)}">`).join("");$("foot").innerHTML=m.foot;
+$("h1").textContent=m.title||m.name+" cards";$("find").placeholder=m.find||"Set, number, rarity or year";$("intro").textContent=m.intro;$("fan").innerHTML=m.fan.map(([i,t])=>`<img src="${k}/img/${i}.jpg" alt="${E(t)}">`).join("");$("foot").innerHTML=m.foot;
 $("kind").options[1].textContent=m.name+" cards";$("kind").options[2].textContent="Features "+m.name;$("kind").options[3].textContent=m.vintage||"";$("kindl").hidden=!m.vintage;
 let f=[];try{f=JSON.parse(localStorage["filters:"+k]||"[]")}catch{}["find","lang","show","sort","kind"].forEach((i,n)=>$(i).value=f[n]??(i=="sort"?"old":""));
 $("mtitle").textContent=m.name+" merch";$("mnote").textContent=m.merchNote||"";cat="All";merch();if($("dlg").open)$("dlg").close();

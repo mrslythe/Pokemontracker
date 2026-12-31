@@ -1,9 +1,9 @@
 # Pocket Binder
 
-English and Japanese Scyther, Raikou, Ampharos and Miltank cards, with prices, price history, shop links, and a private list of what you own and what you paid.
+English and Japanese Scyther, Raikou, Ampharos and Miltank cards, and cards illustrated by Sekio, with prices, price history, shop links, and a private list of what you own and what you paid.
 
 - `site/` is the whole website: plain HTML, CSS and JavaScript, with no build step.
-- `site/scyther/`, `site/raikou/`, `site/ampharos/` and `site/miltank/` hold each Pokémon's cards, pictures and prices. Settings for all of them are in `site/mons.js`.
+- `site/scyther/`, `site/raikou/`, `site/ampharos/`, `site/miltank/` and `site/sekio/` hold each collection's cards, pictures and prices. Settings for all of them are in `site/mons.js`.
 - `update.py` refreshes prices from [TCGCSV](https://tcgcsv.com). GitHub runs it every day (`.github/workflows/prices.yml`), and the page reads the new prices straight from this repository.
 - Netlify hosts the site (`netlify.toml`). Sign-in is Netlify Identity, and `netlify/functions/list.mjs` keeps each person's list private in Netlify Blobs. Where Identity isn't on, lists are saved in the browser.
 - `site/lib/identity.js` is Netlify's sign-in library, bundled with `npm run identity`.

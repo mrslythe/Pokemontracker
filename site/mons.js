@@ -1,4 +1,4 @@
-// One entry per Pokémon. Data files live in the folder with the same name.
+// One entry per Pokémon or artist. Data files live in the folder with the same name.
 const eb=q=>"https://www.ebay.com/sch/i.html?_nkw="+encodeURIComponent(q)+"&LH_BIN=1&_sop=15",PC="https://www.pokemoncenter.com/product/";
 const MONS={
 scyther:{name:"Scyther",intro:"Every English and Japanese Scyther card, plus the cards Scyther sneaks into, with prices and where to buy.",
@@ -58,5 +58,8 @@ miltank:{name:"Miltank",intro:"English and Japanese Miltank cards, with prices a
 ["Home","Moomoo Milk metal sign","$29.99","Pokémon Center","https://www.pokemoncenter.com/category/kitchen","Official, from the 2026 Miltank kitchen collection. Launch price. The link opens the kitchen section.",""],
 ["Home","Moomoo Milk bottles and caddy, set of 4","$59.99","Pokémon Center","https://www.pokemoncenter.com/category/kitchen","Official, from the 2026 Miltank kitchen collection. Launch price. The link opens the kitchen section.",""],
 ["Plush","Miltank plush resale","Prices vary","eBay",eb("miltank plush pokemon center"),"Resale listings, cheapest first. Look for the Sitting Cuties version with a Pokémon Center tag.",""],
-["Clothes","Miltank shirts and stickers","Prices vary","Redbubble","https://www.redbubble.com/shop/miltank+pokemon","Fan designs. The link opens all Miltank designs.",""]]}
+["Clothes","Miltank shirts and stickers","Prices vary","Redbubble","https://www.redbubble.com/shop/miltank+pokemon","Fan designs. The link opens all Miltank designs.",""]]},
+sekio:{name:"Sekio",title:"Cards by Sekio",find:"Pokémon, set, number or year",intro:"Pokémon cards illustrated by the artist Sekio, with prices and where to buy.",
+ fan:[["175381","Magikarp card from Dragon Majesty"],["516159","Vileplume card from 151"],["178976","Eevee card from Lost Thunder"]],
+ foot:"The card list comes from <a href=\"https://www.serebii.net/card/dex/artist/sekio.shtml\" target=\"_blank\" rel=\"noopener\">Serebii's Sekio page</a>, which lists 73 cards. Most are the English printings, so most Japanese versions aren't included."}
 };
