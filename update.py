@@ -1,7 +1,7 @@
 """Refresh card prices from TCGCSV (daily mirror of TCGplayer prices).
 usage: python update.py site/scyther site/raikou ...
-Also fills missing days of history from the daily archives, a few per run.
-Each archive is downloaded once and shared by every folder that needs it."""
+TCGCSV took its archive of past prices down around 2027-01-01, so history now grows by one day per run.
+If the archive returns, set BACKFILL_SECONDS to fill missing days; each archive is downloaded once and shared."""
 import sys,os,json,io,time,datetime as D,urllib.request,tempfile
 from concurrent.futures import ThreadPoolExecutor
 UA={"User-Agent":"CardPriceTracker/1.0"}
@@ -10,7 +10,7 @@ def get(u):
         try: return urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=60).read()
         except Exception as e:
             err=e
-            if getattr(e,"code",0)==429: break
+            if getattr(e,"code",0) in (403,429): break
             time.sleep(2*(i+1))
     raise err
 def pick(rows,want):
@@ -68,11 +68,11 @@ def main():
     rank={}
     for s in ok:
         for i,d in enumerate(s["need"]): n,r=rank.get(d,(0,i)); rank[d]=(n+1,min(r,i))
-    bad=[]; t0=time.time(); budget=int(os.environ.get("BACKFILL_SECONDS","45"))
+    bad=[]; t0=time.time(); budget=int(os.environ.get("BACKFILL_SECONDS","0"))
     # Gentle on the free service: one archive at a time, stop at the first refusal or after the time budget.
     # Whatever is left is picked up by later runs.
     for d in sorted(rank,key=lambda d:(-rank[d][0],rank[d][1],d)):
-        if time.time()-t0>budget: break
+        if time.time()-t0>=budget: break
         users=[s for s in ok if d in s["need"]]
         _,r=archive((d,sorted(set().union(*(s["groups"] for s in users))),set().union(*(s["want"] for s in users))))
         if isinstance(r,dict):
@@ -80,7 +80,7 @@ def main():
                 s["P"]["days"][d]={**s["P"]["days"].get(d,{}),**{k:v for k,v in r.items() if k in s["want"]}}; s["P"]["full"].append(d); s["filled"]+=1
         else:
             bad.append((d,r))
-            if "429" in r: break
+            if "429" in r or "403" in r: break
         time.sleep(1)
     for s in ok:
         # keep daily points for 60 days, then one per week, so the file stays small

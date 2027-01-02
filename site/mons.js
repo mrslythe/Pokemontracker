@@ -78,5 +78,8 @@ hikarukoike:{name:"Hikaru Koike",artist:1,title:"Cards by Hikaru Koike",find:"Na
  foot:"The card list comes from <a href=\"https://www.serebii.net/card/dex/artist/hikarukoike.shtml\" target=\"_blank\" rel=\"noopener\">Serebii's Hikaru Koike page</a>, which lists 46 cards, plus the five numbered holo versions from Aquapolis and Skyridge. Most are the English printings, so most Japanese versions aren't included."},
 dsuke:{name:"Dsuke",artist:1,title:"Cards by Dsuke",find:"Name, set, number or year",intro:"Pokémon cards illustrated by Dsuke, with prices and where to buy.",
  fan:[["550228", "Lairon card from Twilight Masquerade"], ["676036", "Salazzle card from Ascended Heroes"], ["542646", "Scyther card from Temporal Forces"]],
- foot:"The card list comes from <a href=\"https://www.serebii.net/card/dex/artist/dsuke.shtml\" target=\"_blank\" rel=\"noopener\">Serebii's Dsuke page</a>, which lists 28 cards. Most are the English printings, so most Japanese versions aren't included."}
+ foot:"The card list comes from <a href=\"https://www.serebii.net/card/dex/artist/dsuke.shtml\" target=\"_blank\" rel=\"noopener\">Serebii's Dsuke page</a>, which lists 28 cards. Most are the English printings, so most Japanese versions aren't included."},
+kedamahadaitaiyawarakai:{name:"Kedamahadaitai Yawarakai",artist:1,title:"Cards by Kedamahadaitai Yawarakai",find:"Name, set, number or year",intro:"Pokémon cards illustrated by Kedamahadaitai Yawarakai, with prices and where to buy.",
+ fan:[["515955", "Ekans card from 151"], ["523698", "Joltik card from Paradox Rift"], ["642573", "Duosion illustration rare card from Black Bolt"]],
+ foot:"The card list comes from <a href=\"https://www.serebii.net/card/dex/artist/kedamahadaitaiyawarakai.shtml\" target=\"_blank\" rel=\"noopener\">Serebii's Kedamahadaitai Yawarakai page</a>, which lists 12 cards. These are the English printings, so Japanese versions aren't included."}
 };

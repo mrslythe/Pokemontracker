@@ -1,0 +1,18 @@
+[
+{"id": 728028, "cat": 3, "groupId": 24831, "lang": "EN", "set": "ME06: Delta Reign", "name": "Onix", "variants": [{"key": "728028|Normal", "print": "Normal"}, {"key": "728028|Reverse Holofoil", "print": "Reverse Holofoil"}]},
+{"id": 684430, "cat": 3, "groupId": 24587, "lang": "EN", "set": "ME03: Perfect Order", "name": "Haunter", "variants": [{"key": "684430|Normal", "print": "Normal"}, {"key": "684430|Reverse Holofoil", "print": "Reverse Holofoil"}]},
+{"id": 642191, "cat": 3, "groupId": 24325, "lang": "EN", "set": "SV: Black Bolt", "name": "Rufflet", "variants": [{"key": "642191|Normal", "print": "Normal"}, {"key": "642191|Reverse Holofoil", "print": "Reverse Holofoil"}]},
+{"id": 642359, "cat": 3, "groupId": 24325, "lang": "EN", "set": "SV: Black Bolt", "name": "Rufflet (Master Ball Pattern)", "variants": [{"key": "642359|Holofoil", "print": "Holofoil"}]},
+{"id": 642431, "cat": 3, "groupId": 24325, "lang": "EN", "set": "SV: Black Bolt", "name": "Rufflet (Poke Ball Pattern)", "variants": [{"key": "642431|Holofoil", "print": "Holofoil"}]},
+{"id": 642192, "cat": 3, "groupId": 24325, "lang": "EN", "set": "SV: Black Bolt", "name": "Braviary", "variants": [{"key": "642192|Normal", "print": "Normal"}, {"key": "642192|Reverse Holofoil", "print": "Reverse Holofoil"}]},
+{"id": 642360, "cat": 3, "groupId": 24325, "lang": "EN", "set": "SV: Black Bolt", "name": "Braviary (Master Ball Pattern)", "variants": [{"key": "642360|Holofoil", "print": "Holofoil"}]},
+{"id": 642432, "cat": 3, "groupId": 24325, "lang": "EN", "set": "SV: Black Bolt", "name": "Braviary (Poke Ball Pattern)", "variants": [{"key": "642432|Holofoil", "print": "Holofoil"}]},
+{"id": 642573, "cat": 3, "groupId": 24325, "lang": "EN", "set": "SV: Black Bolt", "name": "Duosion - 119/086", "variants": [{"key": "642573|Holofoil", "print": "Holofoil"}]},
+{"id": 589943, "cat": 3, "groupId": 23651, "lang": "EN", "set": "SV08: Surging Sparks", "name": "Feebas - 041/191", "variants": [{"key": "589943|Normal", "print": "Normal"}, {"key": "589943|Reverse Holofoil", "print": "Reverse Holofoil"}]},
+{"id": 550085, "cat": 3, "groupId": 23473, "lang": "EN", "set": "SV06: Twilight Masquerade", "name": "Poliwag", "variants": [{"key": "550085|Normal", "print": "Normal"}, {"key": "550085|Reverse Holofoil", "print": "Reverse Holofoil"}]},
+{"id": 542812, "cat": 3, "groupId": 23381, "lang": "EN", "set": "SV05: Temporal Forces", "name": "Bronzor - 068/162", "variants": [{"key": "542812|Normal", "print": "Normal"}, {"key": "542812|Reverse Holofoil", "print": "Reverse Holofoil"}]},
+{"id": 534387, "cat": 3, "groupId": 23353, "lang": "EN", "set": "SV: Paldean Fates", "name": "Clobbopus", "variants": [{"key": "534387|Normal", "print": "Normal"}, {"key": "534387|Reverse Holofoil", "print": "Reverse Holofoil"}]},
+{"id": 523698, "cat": 3, "groupId": 23286, "lang": "EN", "set": "SV04: Paradox Rift", "name": "Joltik - 064/182", "variants": [{"key": "523698|Normal", "print": "Normal"}, {"key": "523698|Reverse Holofoil", "print": "Reverse Holofoil"}]},
+{"id": 515955, "cat": 3, "groupId": 23237, "lang": "EN", "set": "SV: Scarlet & Violet 151", "name": "Ekans", "variants": [{"key": "515955|Normal", "print": "Normal"}, {"key": "515955|Reverse Holofoil", "print": "Reverse Holofoil"}]},
+{"id": 509901, "cat": 3, "groupId": 23228, "lang": "EN", "set": "SV03: Obsidian Flames", "name": "Inkay", "variants": [{"key": "509901|Normal", "print": "Normal"}, {"key": "509901|Reverse Holofoil", "print": "Reverse Holofoil"}]}
+]
